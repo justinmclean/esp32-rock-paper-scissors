@@ -1,0 +1,5 @@
+data/
+/rps
+__pycache__/
+firmware/.pio/
+/hf-upload/
