@@ -29,7 +29,7 @@ The bar shows how predictable you are over the last 20 rounds. The line marks ch
     recorded games between people and bots, and fixed. It knows what people open with
     (paper 44%, rock 30%, scissors 26%) and what they tend to do after a win or a loss.
   - every member again in two shifted forms, for a player who thinks a step or two ahead
-    ("it will expect rock, so I'll play paper"): 43 members in all.
+    ("it will expect rock, so I'll play paper"): 48 members in all.
 - **Trust is earned.** Each member is scored on how well it has predicted you lately, and
   the team's prediction leans on the best of them. The human-habits network starts with a
   head start, so the first rounds of a game aren't guesses; once the others know you, they
